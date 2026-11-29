@@ -1,0 +1,91 @@
+############################
+## IntelliJ
+############################
+
+out/
+.idea/
+.idea_modules/
+*.iml
+*.ipr
+*.iws
+
+############################
+## Eclipse
+############################
+
+.settings/
+bin/
+tmp/
+.metadata
+.classpath
+.project
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.loadpath
+.factorypath
+
+
+## OS X
+############################
+
+.DS_Store
+
+//4. Reset:
+
+1. do some wrong changes at remote (wrong push)
+
+2. git log --oneline --> it will give you the commit history
+
+3. copy the (N-1) commit hash code (ID)
+
+4. and use reset: git reset --hard 66744b1 (ID)
+
+5. finally do the force push to the remote side
+
+git push -f origin master
+
+6. that wrong file should be deleted from remote side
+   (reverted back to the previous commit)
+
+
+
+//.gitignore file:
+
+allure-results/
+screenshots/
+screenshot/
+test-output/
+build/
+
+
+############################
+## Java
+############################
+
+.mtj.tmp/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+activityLog.log
+
+############################
+## Maven
+############################
+
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+pom.xml.bak
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
