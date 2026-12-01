@@ -19,11 +19,11 @@ await page.waitForTimeout(4000);
 await page.getByRole ('checkbox',{name : 'Check me!'}).click();
 await page.waitForTimeout (4000) ;
 await page.getByText('Radio Button', { exact: true }).first().click ();
-await page.waitForTimeout (5000) ;
+await page.waitForTimeout (1000) ;
 await page.getByTestId ('radio-combo-gender-male').click ();
-await page.waitForTimeout (5000) ;
+await page.waitForTimeout (2000) ;
 await page.getByRole ('radio',{name : '35+'}).click ();
-await page.waitForTimeout (5000) ;
+await page.waitForTimeout (2000) ;
 
 
 })
