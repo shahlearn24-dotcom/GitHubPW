@@ -14,7 +14,7 @@ test('search test',async({ })=>{
     test.fail() //test expected to fail (known issue)
 console.log("title test4");
 })
-test('cart test',async({ })=>{
+test.fail('cart test',async({ })=>{
 console.log("title test5");
 })
 
